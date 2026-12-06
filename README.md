@@ -4,7 +4,7 @@
 
 # Vibe Check
 
-One funny, specific line naming the vibe this codebase gives off: every program in the repo does exactly one thing — write a single line to a file — and the README explaining why is longer than all the code combined.
+One funny, specific line naming the vibe this codebase gives off: every program in the repo does exactly one thing — write a single line to a file — and the README explaining why is longer than all the code combined, with three badges to prove it.
 
 ## Run it
 
